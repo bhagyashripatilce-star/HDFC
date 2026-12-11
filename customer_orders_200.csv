@@ -1,0 +1,201 @@
+order_id,customer_id,customer_name,city,state,age,gender,product,category,quantity,unit_price,order_date,payment_method,payment_status,order_status,rating,discount,delivery_days,email
+O0001,C015,Simran,Hyderabad,Telangana,41.0,Female,Mixer,Home,3,4500,2026-03-13,Debit Card,Failed,Processing,3.0,0.0,1.0,simran382@example.com
+O0002,C030,Ananya,Bengaluru,Karnataka,42.0,Male,Shoes,Fashion,2,2500,2026-07-11,Debit Card,Pending,Processing,5.0,10.0,1.0,ananya570@example.com
+O0003,C062,Meera,Jaipur,Rajasthan,24.0,Male,Lamp,Home,2,1200,2026-06-24,Credit Card,Success,Shipped,4.0,10.0,1.0,meera30@example.com
+O0004,C009,Isha,Nagpur,Maharashtra,25.0,Male,Mobile,Electronics,2,25000,2026-02-22,UPI,Success,Shipped,3.0,10.0,4.0,isha952@example.com
+O0005,C004,Riya,Nagpur,Maharashtra,51.0,Female,Shoes,Fashion,2,2500,2026-02-23,Cash on Delivery,Success,Shipped,3.0,,4.0,riya211@example.com
+O0006,C062,Isha,Chennai,Tamil Nadu,58.0,Male,Jeans,Fashion,4,1800,2026-08-01,Net Banking,Failed,Delivered,4.0,10.0,7.0,isha166@example.com
+O0007,C001,Vikram,Pune,Maharashtra,22.0,Male,Backpack,Fashion,4,1500,2026-05-16,Credit Card,Success,Delivered,5.0,15.0,4.0,vikram499@example.com
+O0008,C072,Vikram,Ahmedabad,Gujarat,52.0,Male,Backpack,Fashion,4,1500,2026-02-02,Debit Card,Failed,Delivered,5.0,5.0,3.0,vikram622@example.com
+O0009,C014,Rahul,Pune,Maharashtra,49.0,Female,Watch,Accessories,3,3500,2026-07-26,Net Banking,Success,Delivered,4.0,0.0,5.0,rahul909@example.com
+O0010,C015,Vikram,Hyderabad,Telangana,19.0,Male,Mixer,Home,3,4500,2026-01-29,UPI,Pending,Processing,2.0,5.0,2.0,vikram691@example.com
+O0011,C028,Sneha,Delhi,Delhi,42.0,Female,Bottle,Home,4,700,2026-02-13,UPI,Pending,Cancelled,5.0,5.0,1.0,sneha240@example.com
+O0012,C003,Simran,Pune,Maharashtra,41.0,Male,Mixer,Home,3,4500,2026-07-17,UPI,Success,Delivered,4.0,10.0,2.0,simran984@example.com
+O0013,C058,Sahil,Nagpur,Maharashtra,19.0,Female,Chair,Home,4,6000,2026-09-25,Net Banking,Success,Delivered,4.0,5.0,1.0,sahil651@example.com
+O0014,C002,Aarav,Pune,Maharashtra,34.0,Female,Headphones,Electronics,1,2500,2026-06-21,Net Banking,Success,Cancelled,3.0,10.0,4.0,aarav776@example.com
+O0015,C011,Ananya,Nagpur,Maharashtra,37.0,Male,T-Shirt,Fashion,3,800,2026-08-28,Cash on Delivery,Success,Delivered,4.0,0.0,1.0,ananya773@example.com
+O0016,C019,Rohan,Nashik,Maharashtra,18.0,Female,Lamp,Home,4,1200,2026-07-18,UPI,Pending,Delivered,5.0,5.0,7.0,rohan788@example.com
+O0017,C031,Riya,,Gujarat,18.0,Female,Jeans,Fashion,2,1800,2026-04-09,Cash on Delivery,Pending,Delivered,,10.0,2.0,riya313@example.com
+O0018,C009,Rahul,Delhi,Delhi,28.0,Female,Book,Books,1,500,2026-04-09,Cash on Delivery,Success,Delivered,5.0,5.0,5.0,rahul634@example.com
+O0019,C025,Neha,Bengaluru,Karnataka,38.0,Female,Keyboard,Electronics,1,1800,2026-07-13,Debit Card,Success,Processing,3.0,15.0,2.0,neha825@example.com
+O0020,C059,Aarav,Pune,Maharashtra,47.0,Female,Bottle,Home,3,700,2026-01-22,UPI,Failed,Delivered,5.0,10.0,5.0,aarav618@example.com
+O0021,C004,Meera,Delhi,Delhi,23.0,Female,Headphones,Electronics,3,2500,2026-07-11,UPI,Success,Delivered,,10.0,2.0,meera108@example.com
+O0022,C053,Sahil,Delhi,Delhi,50.0,Male,Chair,Home,3,6000,2026-04-09,Credit Card,Pending,Delivered,2.0,5.0,2.0,sahil265@example.com
+O0023,C054,Pooja,Ahmedabad,Gujarat,43.0,Female,Lamp,Home,2,1200,2026-06-23,UPI,Success,Cancelled,4.0,5.0,2.0,pooja794@example.com
+O0024,C048,Karan,Ahmedabad,Gujarat,24.0,Female,T-Shirt,Fashion,3,800,2026-06-19,Net Banking,Success,Delivered,4.0,10.0,1.0,karan834@example.com
+O0025,C016,Aarav,Nagpur,Maharashtra,42.0,Male,Shoes,Fashion,2,2500,2026-05-23,Net Banking,Pending,Delivered,2.0,10.0,1.0,aarav707@example.com
+O0026,C042,Sahil,Bengaluru,Karnataka,22.0,Female,Keyboard,Electronics,2,1800,2026-02-23,Net Banking,Success,Shipped,4.0,15.0,2.0,sahil112@example.com
+O0027,C055,Nikhil,Nagpur,Maharashtra,36.0,Female,Headphones,Electronics,4,2500,2026-05-24,Credit Card,Failed,Delivered,4.0,5.0,5.0,nikhil613@example.com
+O0028,C001,Amit,Delhi,Delhi,18.0,Male,Bottle,Home,2,700,2026-05-02,Net Banking,Success,Delivered,3.0,0.0,2.0,amit281@example.com
+O0029,C026,Rohan,Bengaluru,Karnataka,,Female,Bottle,Home,4,700,2026-03-27,Credit Card,Success,Processing,2.0,0.0,1.0,rohan213@example.com
+O0030,C039,Meera,Jaipur,Rajasthan,48.0,Female,Mouse,Electronics,4,900,2026-09-11,Debit Card,Failed,Delivered,5.0,10.0,1.0,meera915@example.com
+O0031,C069,Aarav,Jaipur,Rajasthan,29.0,Male,Shoes,Fashion,1,2500,2026-01-04,Cash on Delivery,Success,Delivered,5.0,10.0,5.0,aarav699@example.com
+O0032,C051,Aarav,Pune,Maharashtra,46.0,Female,Mixer,Home,3,4500,2026-04-11,Credit Card,Pending,Delivered,5.0,10.0,2.0,aarav406@example.com
+O0033,C008,Riya,Nashik,Maharashtra,28.0,Female,Headphones,Electronics,1,2500,2026-03-31,Cash on Delivery,Success,Delivered,4.0,0.0,4.0,riya422@example.com
+O0034,C073,Priya,Ahmedabad,Gujarat,49.0,Male,Watch,Accessories,4,3500,2026-07-11,Net Banking,Success,Delivered,5.0,0.0,2.0,priya673@example.com
+O0035,C030,Aditya,Pune,Maharashtra,29.0,Male,Jeans,Fashion,1,1800,2026-03-03,Debit Card,Pending,Delivered,4.0,20.0,3.0,aditya454@example.com
+O0036,C078,Vikram,Ahmedabad,Gujarat,42.0,Male,Bottle,Home,3,700,2026-02-21,Net Banking,Success,Delivered,5.0,5.0,2.0,vikram957@example.com
+O0037,C039,Meera,Nagpur,Maharashtra,40.0,Male,Backpack,Fashion,1,1500,2026-06-30,Debit Card,Success,Delivered,2.0,10.0,3.0,meera742@example.com
+O0038,C009,Nikhil,Mumbai,Maharashtra,46.0,Female,Bottle,Home,2,700,2026-09-10,Debit Card,Failed,Delivered,4.0,20.0,1.0,nikhil174@example.com
+O0039,C065,Meera,Chennai,Tamil Nadu,56.0,Female,Mixer,Home,2,4500,2026-05-25,Credit Card,Success,Processing,5.0,5.0,1.0,meera100@example.com
+O0040,C067,Vikram,Nashik,Maharashtra,58.0,Male,Chair,Home,1,6000,2026-05-21,Debit Card,Success,Shipped,5.0,15.0,4.0,vikram944@example.com
+O0041,C056,Sahil,Ahmedabad,Gujarat,33.0,Male,Backpack,Fashion,1,1500,2026-04-27,Debit Card,Success,Shipped,,10.0,2.0,sahil895@example.com
+O0042,C019,Priya,Delhi,Delhi,20.0,Male,Headphones,Electronics,4,2500,2026-02-16,UPI,Success,Delivered,5.0,10.0,4.0,priya665@example.com
+O0043,C076,Meera,Jaipur,Rajasthan,45.0,Male,Shoes,Fashion,4,2500,2026-06-05,UPI,Failed,Delivered,3.0,10.0,3.0,meera741@example.com
+O0044,C033,Sahil,Nagpur,Maharashtra,23.0,Male,Backpack,Fashion,1,1500,2026-07-31,Net Banking,Failed,Shipped,4.0,0.0,1.0,sahil603@example.com
+O0045,C056,Ananya,Ahmedabad,Gujarat,35.0,Male,Watch,Accessories,2,3500,2026-08-30,UPI,Success,Processing,3.0,5.0,4.0,
+O0046,C033,Sahil,Delhi,Delhi,22.0,Male,Mixer,Home,2,4500,2026-04-15,Debit Card,Success,Delivered,1.0,0.0,4.0,sahil872@example.com
+O0047,C037,Rahul,Delhi,Delhi,30.0,Female,Mouse,Electronics,2,900,2026-03-24,UPI,Success,Processing,4.0,0.0,7.0,rahul781@example.com
+O0048,C072,Neha,Pune,Maharashtra,18.0,Female,Mobile,Electronics,3,25000,2026-06-03,Net Banking,Success,Delivered,4.0,15.0,2.0,neha63@example.com
+O0049,C047,Sahil,Ahmedabad,Gujarat,51.0,Female,Lamp,Home,3,1200,2026-07-26,Credit Card,Failed,Processing,5.0,15.0,7.0,sahil815@example.com
+O0050,C051,Nikhil,Mumbai,Maharashtra,46.0,Female,Book,Books,3,500,2026-09-06,UPI,Success,Shipped,4.0,10.0,4.0,nikhil909@example.com
+O0051,C069,Sahil,Jaipur,Rajasthan,40.0,Female,Bottle,Home,2,700,2026-09-19,Debit Card,Failed,Delivered,4.0,10.0,2.0,sahil192@example.com
+O0052,C004,Meera,Bengaluru,Karnataka,36.0,Male,Shoes,Fashion,4,2500,2026-07-03,Credit Card,Success,Delivered,5.0,10.0,,meera798@example.com
+O0053,C005,Sneha,Jaipur,Rajasthan,26.0,Male,Laptop,Electronics,1,55000,2026-01-12,UPI,Success,Cancelled,4.0,10.0,4.0,sneha803@example.com
+O0054,C063,Nikhil,Bengaluru,Karnataka,32.0,Male,Shoes,Fashion,4,2500,2026-03-02,Credit Card,Success,Delivered,5.0,0.0,3.0,nikhil312@example.com
+O0055,C002,Isha,Hyderabad,Telangana,35.0,Female,Shoes,Fashion,1,2500,2026-06-03,Debit Card,Success,Delivered,5.0,20.0,3.0,isha515@example.com
+O0056,C028,Nikhil,Nashik,Maharashtra,34.0,Female,Backpack,Fashion,2,1500,2026-02-08,UPI,Success,Delivered,3.0,5.0,1.0,nikhil534@example.com
+O0057,C018,Pooja,Nagpur,Maharashtra,43.0,Female,Headphones,Electronics,3,2500,2026-08-16,Debit Card,Success,Delivered,5.0,5.0,2.0,pooja329@example.com
+O0058,C033,Aditya,Chennai,Tamil Nadu,47.0,Female,T-Shirt,Fashion,1,800,2026-05-30,UPI,Failed,Cancelled,4.0,10.0,5.0,aditya616@example.com
+O0059,C031,Rohan,Hyderabad,Telangana,23.0,Male,Headphones,Electronics,4,2500,2026-08-17,Debit Card,Pending,Cancelled,4.0,,5.0,rohan127@example.com
+O0060,C075,Ananya,Ahmedabad,Gujarat,36.0,Male,Lamp,Home,4,1200,2026-01-26,Cash on Delivery,Success,Processing,5.0,0.0,2.0,ananya733@example.com
+O0061,C001,Kavya,Pune,Maharashtra,50.0,Female,Lamp,Home,2,1200,2026-05-22,Credit Card,Failed,Cancelled,3.0,10.0,3.0,kavya911@example.com
+O0062,C002,Pooja,Delhi,Delhi,28.0,Female,Bottle,Home,1,700,2026-06-17,Debit Card,Success,Shipped,4.0,10.0,4.0,pooja920@example.com
+O0063,C060,Rahul,,Maharashtra,46.0,Male,Chair,Home,4,6000,2026-05-17,UPI,Success,Shipped,4.0,20.0,4.0,rahul849@example.com
+O0064,C030,Isha,Delhi,Delhi,42.0,Female,Bottle,Home,3,700,2026-08-01,UPI,Failed,Processing,3.0,10.0,7.0,isha758@example.com
+O0065,C039,Neha,Mumbai,Maharashtra,42.0,Male,Shoes,Fashion,4,2500,2026-01-14,Credit Card,Success,Processing,4.0,15.0,3.0,neha154@example.com
+O0066,C051,Neha,Delhi,Delhi,46.0,Female,Shoes,Fashion,3,2500,2026-07-17,Debit Card,Success,Delivered,4.0,0.0,5.0,neha298@example.com
+O0067,C027,Sneha,Nagpur,Maharashtra,55.0,Male,Backpack,Fashion,3,1500,2026-09-11,Cash on Delivery,Pending,Cancelled,5.0,10.0,4.0,sneha918@example.com
+O0068,C015,Simran,Chennai,Tamil Nadu,48.0,Male,Shoes,Fashion,1,2500,2026-05-16,Cash on Delivery,Failed,Processing,3.0,15.0,4.0,simran636@example.com
+O0069,C069,Karan,Nagpur,Maharashtra,60.0,Female,Book,Books,4,500,2026-01-11,Net Banking,Success,Cancelled,3.0,5.0,2.0,karan405@example.com
+O0070,C060,Riya,Chennai,Tamil Nadu,46.0,Female,Backpack,Fashion,3,1500,2026-05-13,UPI,Failed,Delivered,5.0,5.0,1.0,riya471@example.com
+O0071,C001,Karan,Bengaluru,Karnataka,57.0,Male,Jeans,Fashion,2,1800,2026-04-11,UPI,Failed,Delivered,5.0,0.0,7.0,karan920@example.com
+O0072,C052,Amit,Delhi,Delhi,55.0,Male,Watch,Accessories,1,3500,2026-04-27,Credit Card,Success,Delivered,2.0,5.0,5.0,amit395@example.com
+O0073,C059,Sahil,Mumbai,Maharashtra,41.0,Male,Book,Books,4,500,2026-09-08,Net Banking,Success,Cancelled,3.0,10.0,3.0,sahil170@example.com
+O0074,C049,Riya,Bengaluru,Karnataka,57.0,Male,Mouse,Electronics,3,900,2026-03-25,UPI,Success,Delivered,5.0,20.0,3.0,riya570@example.com
+O0075,C056,Arjun,Hyderabad,Telangana,35.0,Female,Book,Books,3,500,2026-02-01,Debit Card,Failed,Delivered,1.0,10.0,3.0,arjun778@example.com
+O0076,C038,Ananya,Mumbai,Maharashtra,36.0,Female,T-Shirt,Fashion,3,800,2026-05-12,Cash on Delivery,Success,Processing,2.0,15.0,2.0,ananya887@example.com
+O0077,C008,Riya,Pune,Maharashtra,54.0,Male,Jeans,Fashion,1,1800,2026-09-04,UPI,Success,Delivered,4.0,10.0,2.0,riya588@example.com
+O0078,C078,Ananya,Chennai,Tamil Nadu,35.0,Female,Headphones,Electronics,4,2500,2026-04-30,UPI,Success,Shipped,,0.0,3.0,ananya16@example.com
+O0079,C019,Arjun,Hyderabad,Telangana,19.0,Male,Mixer,Home,4,4500,2026-07-07,Cash on Delivery,Success,Delivered,,10.0,2.0,arjun716@example.com
+O0080,C038,Rahul,Nagpur,Maharashtra,41.0,Female,Mouse,Electronics,4,900,2026-08-10,Debit Card,Success,Delivered,5.0,0.0,,rahul602@example.com
+O0081,C014,Sahil,Hyderabad,Telangana,21.0,Female,Mobile,Electronics,1,25000,2026-02-09,Net Banking,Success,Processing,4.0,0.0,4.0,sahil675@example.com
+O0082,C070,Rahul,Mumbai,Maharashtra,42.0,Female,Book,Books,2,500,2026-05-08,Net Banking,Failed,Delivered,5.0,5.0,3.0,rahul387@example.com
+O0083,C040,Sneha,Jaipur,Rajasthan,38.0,Female,Book,Books,2,500,2026-09-25,Credit Card,Failed,Delivered,4.0,10.0,5.0,sneha485@example.com
+O0084,C051,Karan,Mumbai,Maharashtra,56.0,Male,Laptop,Electronics,1,55000,2026-01-29,Credit Card,Failed,Delivered,4.0,5.0,4.0,karan753@example.com
+O0085,C022,Nikhil,Hyderabad,Telangana,60.0,Male,Shoes,Fashion,1,2500,2026-09-07,Credit Card,Pending,Shipped,3.0,15.0,5.0,nikhil491@example.com
+O0086,C040,Amit,Mumbai,Maharashtra,20.0,Male,Backpack,Fashion,1,1500,2026-05-09,Cash on Delivery,Success,Processing,5.0,5.0,2.0,amit507@example.com
+O0087,C012,Sneha,Nashik,Maharashtra,29.0,Female,Mobile,Electronics,3,25000,2026-04-11,Debit Card,Pending,Delivered,,0.0,7.0,sneha327@example.com
+O0088,C080,Sahil,Chennai,Tamil Nadu,,Female,Jeans,Fashion,2,1800,2026-07-19,Credit Card,Success,Delivered,4.0,0.0,,sahil56@example.com
+O0089,C026,Sahil,Hyderabad,Telangana,25.0,Male,Jeans,Fashion,1,1800,2026-03-27,Net Banking,Success,Cancelled,2.0,15.0,2.0,sahil507@example.com
+O0090,C018,Simran,Mumbai,Maharashtra,51.0,Male,Jeans,Fashion,3,1800,2026-04-13,Debit Card,Success,Cancelled,5.0,0.0,1.0,simran140@example.com
+O0091,C015,Kavya,Chennai,Tamil Nadu,59.0,Female,Jeans,Fashion,4,1800,2026-01-04,Credit Card,Failed,Cancelled,4.0,10.0,5.0,kavya117@example.com
+O0092,C034,Rohan,Hyderabad,Telangana,46.0,Male,Watch,Accessories,2,3500,2026-09-08,Net Banking,Failed,Processing,4.0,20.0,1.0,rohan967@example.com
+O0093,C016,Kavya,Delhi,Delhi,18.0,Male,Backpack,Fashion,4,1500,2026-08-24,Net Banking,Success,Delivered,2.0,5.0,3.0,kavya698@example.com
+O0094,C018,Riya,Chennai,Tamil Nadu,41.0,Female,Keyboard,Electronics,2,1800,2026-06-02,Debit Card,Success,Processing,,5.0,3.0,riya973@example.com
+O0095,C043,Rahul,Jaipur,Rajasthan,25.0,Male,Mixer,Home,4,4500,2026-07-17,Net Banking,Success,Cancelled,5.0,0.0,,rahul669@example.com
+O0096,C074,Aditya,Nashik,Maharashtra,22.0,Female,Chair,Home,3,6000,2026-08-14,UPI,Success,Delivered,1.0,,5.0,aditya782@example.com
+O0097,C061,Rohan,Ahmedabad,Gujarat,30.0,Male,Keyboard,Electronics,3,1800,2026-06-27,UPI,Success,Cancelled,,20.0,3.0,rohan129@example.com
+O0098,C011,Priya,Ahmedabad,Gujarat,26.0,Female,Chair,Home,1,6000,2026-05-03,UPI,Pending,Processing,5.0,,5.0,priya472@example.com
+O0099,C079,Karan,Delhi,Delhi,45.0,Male,Book,Books,2,500,2026-09-08,UPI,Failed,Delivered,4.0,,1.0,karan974@example.com
+O0100,C062,Neha,Mumbai,Maharashtra,50.0,Female,Mixer,Home,1,4500,2026-04-25,Debit Card,Success,Delivered,4.0,10.0,3.0,neha271@example.com
+O0101,C059,Aarav,Chennai,Tamil Nadu,44.0,Female,Book,Books,4,500,2026-06-18,Net Banking,Failed,Delivered,3.0,20.0,1.0,aarav431@example.com
+O0102,C023,Arjun,Jaipur,Rajasthan,31.0,Male,Lamp,Home,2,1200,2026-06-09,Cash on Delivery,Success,Processing,5.0,0.0,5.0,
+O0103,C046,Ananya,Hyderabad,Telangana,52.0,Male,Mixer,Home,3,4500,2026-04-23,Credit Card,Success,Delivered,2.0,5.0,1.0,ananya335@example.com
+O0104,C028,Ananya,Ahmedabad,Gujarat,21.0,Female,Lamp,Home,4,1200,2026-08-10,UPI,Failed,Processing,5.0,0.0,4.0,ananya740@example.com
+O0105,C065,Sahil,Bengaluru,Karnataka,53.0,Male,Watch,Accessories,2,3500,2026-04-30,Cash on Delivery,Success,Delivered,5.0,,7.0,sahil772@example.com
+O0106,C006,Karan,Hyderabad,Telangana,46.0,Male,Laptop,Electronics,3,55000,2026-03-20,Debit Card,Success,Delivered,5.0,5.0,2.0,karan525@example.com
+O0107,C029,Vikram,Ahmedabad,Gujarat,20.0,Female,Lamp,Home,1,1200,2026-03-16,Cash on Delivery,Pending,Delivered,5.0,0.0,1.0,vikram858@example.com
+O0108,C059,Nikhil,Chennai,Tamil Nadu,55.0,Female,Mouse,Electronics,4,900,2026-09-19,Net Banking,Success,Delivered,4.0,5.0,2.0,nikhil536@example.com
+O0109,C024,Sahil,Nashik,Maharashtra,32.0,Female,Backpack,Fashion,4,1500,2026-07-27,Credit Card,Success,Shipped,3.0,20.0,4.0,sahil36@example.com
+O0110,C064,Vikram,Nagpur,Maharashtra,31.0,Male,Headphones,Electronics,4,2500,2026-06-30,Cash on Delivery,Pending,Delivered,5.0,15.0,3.0,vikram464@example.com
+O0111,C038,Priya,Nagpur,Maharashtra,34.0,Male,Backpack,Fashion,4,1500,2026-08-02,Credit Card,Failed,Processing,5.0,5.0,,priya81@example.com
+O0112,C038,Isha,Mumbai,Maharashtra,39.0,Female,Lamp,Home,4,1200,2026-01-11,UPI,Failed,Delivered,5.0,15.0,1.0,isha700@example.com
+O0113,C046,Kavya,Pune,Maharashtra,50.0,Male,Backpack,Fashion,4,1500,2026-03-21,UPI,Pending,Shipped,4.0,15.0,7.0,kavya11@example.com
+O0114,C033,Aditya,Ahmedabad,Gujarat,32.0,Male,Chair,Home,1,6000,2026-04-26,Cash on Delivery,Success,Cancelled,4.0,,2.0,aditya115@example.com
+O0115,C061,Neha,Pune,Maharashtra,29.0,Female,Book,Books,3,500,2026-05-03,Credit Card,Success,Cancelled,5.0,10.0,2.0,neha273@example.com
+O0116,C007,Nikhil,Nagpur,Maharashtra,58.0,Female,Book,Books,3,500,2026-03-25,Debit Card,Pending,Cancelled,5.0,10.0,4.0,nikhil709@example.com
+O0117,C012,Kavya,Mumbai,Maharashtra,25.0,Male,Jeans,Fashion,1,1800,2026-01-25,Net Banking,Failed,Delivered,3.0,,2.0,kavya742@example.com
+O0118,C070,Arjun,Hyderabad,Telangana,46.0,Male,Bottle,Home,2,700,2026-07-30,UPI,Failed,Delivered,4.0,0.0,3.0,arjun959@example.com
+O0119,C031,Kavya,Hyderabad,Telangana,41.0,Male,Laptop,Electronics,2,55000,2026-01-24,Debit Card,Pending,Processing,4.0,5.0,,kavya571@example.com
+O0120,C066,Priya,Ahmedabad,Gujarat,35.0,Male,Watch,Accessories,3,3500,2026-09-19,UPI,Success,Delivered,5.0,20.0,2.0,priya561@example.com
+O0121,C042,Neha,,Maharashtra,31.0,Male,Keyboard,Electronics,4,1800,2026-01-14,UPI,Success,Processing,5.0,10.0,2.0,neha513@example.com
+O0122,C070,Ananya,Nagpur,Maharashtra,53.0,Male,Jeans,Fashion,1,1800,2026-01-28,Debit Card,Success,Delivered,5.0,5.0,4.0,ananya310@example.com
+O0123,C014,Rohan,Jaipur,Rajasthan,60.0,Male,T-Shirt,Fashion,4,800,2026-04-03,UPI,Success,Shipped,5.0,5.0,2.0,rohan981@example.com
+O0124,C037,Simran,Bengaluru,Karnataka,32.0,Female,Bottle,Home,3,700,2026-07-23,Debit Card,Failed,Delivered,5.0,15.0,3.0,simran911@example.com
+O0125,C002,Riya,Nagpur,Maharashtra,22.0,Male,Chair,Home,1,6000,2026-01-20,Debit Card,Success,Processing,5.0,0.0,2.0,riya170@example.com
+O0126,C043,Simran,Jaipur,Rajasthan,40.0,Female,Mouse,Electronics,2,900,2026-08-05,Cash on Delivery,Success,Processing,5.0,10.0,3.0,simran437@example.com
+O0127,C080,Aditya,Hyderabad,Telangana,55.0,Male,Keyboard,Electronics,2,1800,2026-08-22,Credit Card,Pending,Delivered,3.0,15.0,2.0,aditya526@example.com
+O0128,C030,Karan,Pune,Maharashtra,50.0,Male,Watch,Accessories,2,3500,2026-05-25,Net Banking,Success,Delivered,1.0,20.0,4.0,karan10@example.com
+O0129,C062,Amit,Delhi,Delhi,30.0,Male,Watch,Accessories,4,3500,2026-07-11,Debit Card,Success,Delivered,4.0,20.0,5.0,amit168@example.com
+O0130,C004,Ananya,Nagpur,Maharashtra,18.0,Female,Mixer,Home,2,4500,2026-01-19,UPI,Success,Delivered,5.0,5.0,5.0,ananya353@example.com
+O0131,C076,Nikhil,Delhi,Delhi,52.0,Female,Laptop,Electronics,2,55000,2026-07-18,Credit Card,Failed,Delivered,4.0,5.0,2.0,nikhil949@example.com
+O0132,C078,Neha,Nashik,Maharashtra,46.0,Male,Chair,Home,2,6000,2026-09-22,Cash on Delivery,Success,Processing,5.0,10.0,3.0,neha163@example.com
+O0133,C079,Ananya,Delhi,Delhi,38.0,Male,Mouse,Electronics,4,900,2026-08-16,Net Banking,Success,Cancelled,5.0,15.0,3.0,ananya416@example.com
+O0134,C051,Priya,Ahmedabad,Gujarat,44.0,Male,Book,Books,3,500,2026-05-21,Cash on Delivery,Success,Delivered,3.0,10.0,3.0,priya678@example.com
+O0135,C036,Neha,Nashik,Maharashtra,24.0,Female,Watch,Accessories,2,3500,2026-05-26,Credit Card,Success,Delivered,,15.0,3.0,neha360@example.com
+O0136,C071,Aditya,Hyderabad,Telangana,24.0,Male,Lamp,Home,3,1200,2026-08-29,Cash on Delivery,Success,Processing,4.0,,3.0,aditya831@example.com
+O0137,C047,Aditya,Chennai,Tamil Nadu,41.0,Male,Watch,Accessories,3,3500,2026-05-21,Net Banking,Failed,Cancelled,5.0,15.0,4.0,aditya387@example.com
+O0138,C080,Neha,Jaipur,Rajasthan,56.0,Male,Shoes,Fashion,1,2500,2026-06-03,Credit Card,Success,Processing,4.0,15.0,5.0,neha211@example.com
+O0139,C055,Priya,Nashik,Maharashtra,39.0,Male,Watch,Accessories,2,3500,2026-03-10,Debit Card,Success,Delivered,5.0,10.0,3.0,priya441@example.com
+O0140,C073,Karan,Hyderabad,Telangana,38.0,Male,Watch,Accessories,2,3500,2026-03-18,Credit Card,Failed,Delivered,4.0,,1.0,karan667@example.com
+O0141,C075,Vikram,Bengaluru,Karnataka,53.0,Male,Backpack,Fashion,3,1500,2026-07-07,UPI,Success,Shipped,5.0,10.0,2.0,vikram753@example.com
+O0142,C008,Rohan,Nagpur,Maharashtra,44.0,Male,Backpack,Fashion,1,1500,2026-03-11,Credit Card,Success,Shipped,4.0,15.0,4.0,rohan169@example.com
+O0143,C058,Kavya,Nashik,Maharashtra,25.0,Female,Mixer,Home,3,4500,2026-05-10,Credit Card,Pending,Delivered,4.0,,3.0,kavya671@example.com
+O0144,C031,Rahul,Nagpur,Maharashtra,33.0,Female,Mixer,Home,3,4500,2026-07-27,Cash on Delivery,Success,Cancelled,4.0,15.0,1.0,rahul917@example.com
+O0145,C023,Meera,Nashik,Maharashtra,38.0,Female,Chair,Home,4,6000,2026-04-25,Credit Card,Failed,Shipped,,10.0,5.0,meera93@example.com
+O0146,C016,Vikram,Chennai,Tamil Nadu,19.0,Male,Laptop,Electronics,4,55000,2026-02-07,Credit Card,Pending,Delivered,2.0,0.0,2.0,vikram370@example.com
+O0147,C075,Amit,Ahmedabad,Gujarat,32.0,Female,Laptop,Electronics,3,55000,2026-06-29,Net Banking,Success,Shipped,5.0,0.0,5.0,amit351@example.com
+O0148,C049,Pooja,Nagpur,Maharashtra,23.0,Female,Bottle,Home,2,700,2026-06-15,Cash on Delivery,Success,Processing,4.0,20.0,5.0,pooja76@example.com
+O0149,C035,Nikhil,Ahmedabad,Gujarat,19.0,Male,Mouse,Electronics,2,900,2026-05-10,UPI,Success,Delivered,,10.0,7.0,nikhil802@example.com
+O0150,C080,Isha,Nagpur,Maharashtra,51.0,Male,Laptop,Electronics,2,55000,2026-08-26,Credit Card,Failed,Shipped,4.0,5.0,1.0,isha401@example.com
+O0151,C045,Nikhil,Nagpur,Maharashtra,23.0,Male,Keyboard,Electronics,4,1800,2026-01-12,Debit Card,Pending,Processing,,20.0,2.0,nikhil681@example.com
+O0152,C005,Arjun,Mumbai,Maharashtra,32.0,Male,Lamp,Home,3,1200,2026-09-23,Debit Card,Success,Delivered,4.0,15.0,4.0,arjun466@example.com
+O0153,C073,Rohan,Ahmedabad,Gujarat,54.0,Female,Mouse,Electronics,4,900,2026-07-09,Cash on Delivery,Success,Shipped,5.0,10.0,2.0,rohan368@example.com
+O0154,C038,Priya,Nagpur,Maharashtra,,Female,Bottle,Home,3,700,2026-06-27,Net Banking,Failed,Shipped,4.0,10.0,3.0,priya101@example.com
+O0155,C055,Rahul,Bengaluru,Karnataka,56.0,Male,Chair,Home,2,6000,2026-03-03,Net Banking,Success,Processing,1.0,5.0,4.0,rahul910@example.com
+O0156,C053,Riya,Delhi,Delhi,43.0,Female,Mixer,Home,2,4500,2026-06-22,Credit Card,Pending,Delivered,2.0,10.0,3.0,riya519@example.com
+O0157,C052,Meera,Nagpur,Maharashtra,26.0,Male,Bottle,Home,1,700,2026-02-11,Credit Card,Failed,Delivered,5.0,,5.0,meera434@example.com
+O0158,C058,Pooja,Pune,Maharashtra,25.0,Male,Mobile,Electronics,4,25000,2026-08-20,UPI,Failed,Shipped,5.0,10.0,5.0,pooja954@example.com
+O0159,C069,Aditya,Hyderabad,Telangana,41.0,Female,Headphones,Electronics,4,2500,2026-03-28,UPI,Failed,Processing,1.0,15.0,4.0,aditya492@example.com
+O0160,C058,Simran,Delhi,Delhi,60.0,Male,Mouse,Electronics,3,900,2026-08-16,Net Banking,Success,Shipped,5.0,10.0,2.0,simran451@example.com
+O0161,C038,Neha,Bengaluru,Karnataka,53.0,Female,Watch,Accessories,3,3500,2026-08-08,UPI,Success,Delivered,,10.0,1.0,neha391@example.com
+O0162,C021,Riya,Ahmedabad,Gujarat,49.0,Female,Watch,Accessories,4,3500,2026-05-20,Credit Card,Success,Delivered,5.0,10.0,4.0,riya297@example.com
+O0163,C040,Nikhil,Jaipur,Rajasthan,39.0,Female,Laptop,Electronics,2,55000,2026-07-02,Net Banking,Success,Delivered,4.0,10.0,3.0,nikhil423@example.com
+O0164,C021,Isha,Nashik,Maharashtra,38.0,Female,Laptop,Electronics,3,55000,2026-05-02,Cash on Delivery,Success,Shipped,,5.0,4.0,isha647@example.com
+O0165,C022,Karan,Bengaluru,Karnataka,40.0,Female,Backpack,Fashion,4,1500,2026-09-15,Net Banking,Failed,Processing,5.0,15.0,2.0,karan97@example.com
+O0166,C061,Karan,Bengaluru,Karnataka,42.0,Male,Mouse,Electronics,1,900,2026-07-03,Credit Card,Success,Cancelled,5.0,10.0,5.0,karan137@example.com
+O0167,C001,Meera,Jaipur,Rajasthan,51.0,Male,Shoes,Fashion,4,2500,2026-09-18,Credit Card,Success,Delivered,4.0,0.0,5.0,meera500@example.com
+O0168,C027,Isha,Delhi,Delhi,29.0,Female,Jeans,Fashion,2,1800,2026-04-22,UPI,Failed,Delivered,5.0,0.0,4.0,isha218@example.com
+O0169,C016,Simran,Mumbai,Maharashtra,27.0,Female,Book,Books,3,500,2026-08-11,Debit Card,Success,Processing,2.0,5.0,4.0,simran545@example.com
+O0170,C054,Rahul,Jaipur,Rajasthan,21.0,Female,T-Shirt,Fashion,4,800,2026-07-21,Debit Card,Pending,Shipped,5.0,0.0,3.0,rahul230@example.com
+O0171,C055,Rahul,Chennai,Tamil Nadu,36.0,Female,Watch,Accessories,4,3500,2026-09-11,Net Banking,Success,Cancelled,5.0,5.0,5.0,rahul415@example.com
+O0172,C031,Sneha,Jaipur,Rajasthan,35.0,Female,Mouse,Electronics,4,900,2026-07-11,UPI,Success,Processing,3.0,5.0,3.0,sneha840@example.com
+O0173,C017,Aditya,Ahmedabad,Gujarat,56.0,Female,Laptop,Electronics,2,55000,2026-09-17,Net Banking,Pending,Delivered,5.0,,4.0,aditya146@example.com
+O0174,C010,Simran,Ahmedabad,Gujarat,34.0,Male,Mixer,Home,2,4500,2026-09-16,Net Banking,Failed,Delivered,1.0,15.0,2.0,simran886@example.com
+O0175,C046,Pooja,Nashik,Maharashtra,53.0,Female,Headphones,Electronics,2,2500,2026-03-10,Cash on Delivery,Failed,Processing,4.0,5.0,7.0,pooja591@example.com
+O0176,C035,Vikram,Hyderabad,Telangana,37.0,Male,Mobile,Electronics,1,25000,2026-04-10,Cash on Delivery,Success,Cancelled,3.0,0.0,3.0,vikram673@example.com
+O0177,C030,Kavya,Delhi,Delhi,48.0,Male,Watch,Accessories,2,3500,2026-08-08,Net Banking,Success,Shipped,5.0,,3.0,
+O0178,C045,Kavya,Bengaluru,Karnataka,50.0,Male,Backpack,Fashion,4,1500,2026-07-03,Credit Card,Success,Shipped,5.0,10.0,2.0,kavya996@example.com
+O0179,C015,Karan,Chennai,Tamil Nadu,54.0,Male,Keyboard,Electronics,4,1800,2026-07-18,Credit Card,Failed,Delivered,5.0,15.0,4.0,karan323@example.com
+O0180,C037,Rohan,Delhi,Delhi,50.0,Female,Jeans,Fashion,4,1800,2026-06-10,Net Banking,Success,Processing,3.0,5.0,5.0,rohan602@example.com
+O0181,C039,Karan,Mumbai,Maharashtra,38.0,Female,Backpack,Fashion,2,1500,2026-06-26,UPI,Success,Delivered,2.0,10.0,3.0,karan526@example.com
+O0182,C016,Pooja,Mumbai,Maharashtra,49.0,Male,Mobile,Electronics,4,25000,2026-05-05,Cash on Delivery,Pending,Cancelled,5.0,10.0,1.0,pooja400@example.com
+O0183,C015,Priya,Jaipur,Rajasthan,57.0,Female,Chair,Home,4,6000,2026-08-20,Credit Card,Failed,Cancelled,3.0,5.0,7.0,priya67@example.com
+O0184,C003,Ananya,Pune,Maharashtra,42.0,Female,Backpack,Fashion,4,1500,2026-02-13,Debit Card,Success,Delivered,4.0,0.0,4.0,ananya388@example.com
+O0185,C011,Rahul,Nashik,Maharashtra,26.0,Male,Headphones,Electronics,4,2500,2026-09-25,Credit Card,Success,Shipped,5.0,10.0,4.0,rahul568@example.com
+O0186,C012,Simran,Jaipur,Rajasthan,50.0,Male,T-Shirt,Fashion,2,800,2026-09-20,Net Banking,Success,Processing,,5.0,,simran229@example.com
+O0187,C070,Priya,Delhi,Delhi,38.0,Male,Chair,Home,2,6000,2026-09-03,Credit Card,Success,Delivered,5.0,10.0,7.0,priya679@example.com
+O0188,C059,Sneha,Nagpur,Maharashtra,51.0,Female,Watch,Accessories,3,3500,2026-05-08,Net Banking,Success,Processing,5.0,10.0,4.0,sneha675@example.com
+O0189,C050,Amit,Nashik,Maharashtra,26.0,Female,Keyboard,Electronics,2,1800,2026-07-30,Credit Card,Pending,Shipped,,20.0,4.0,amit734@example.com
+O0190,C030,Rohan,Bengaluru,Karnataka,35.0,Male,Bottle,Home,2,700,2026-06-05,UPI,Success,Cancelled,5.0,5.0,7.0,rohan323@example.com
+O0191,C017,Meera,Hyderabad,Telangana,33.0,Female,T-Shirt,Fashion,1,800,2026-04-18,Debit Card,Success,Cancelled,,10.0,1.0,meera939@example.com
+O0192,C070,Nikhil,Chennai,Tamil Nadu,21.0,Male,Jeans,Fashion,1,1800,2026-05-28,Net Banking,Pending,Delivered,5.0,5.0,4.0,nikhil451@example.com
+O0193,C014,Isha,Nashik,Maharashtra,23.0,Male,Keyboard,Electronics,4,1800,2026-02-08,Debit Card,Success,Delivered,2.0,20.0,4.0,isha260@example.com
+O0194,C014,Isha,Mumbai,Maharashtra,42.0,Female,T-Shirt,Fashion,4,800,2026-07-09,Credit Card,Success,Delivered,,0.0,3.0,isha433@example.com
+O0195,C051,Meera,Bengaluru,Karnataka,36.0,Female,Backpack,Fashion,3,1500,2026-07-20,Net Banking,Pending,Shipped,,10.0,3.0,meera952@example.com
+O0196,C030,Neha,Nagpur,Maharashtra,31.0,Male,Laptop,Electronics,1,55000,2026-06-10,Cash on Delivery,Pending,Delivered,5.0,0.0,2.0,neha231@example.com
+O0197,C041,Neha,Nagpur,Maharashtra,38.0,Male,Mobile,Electronics,4,25000,2026-05-07,Net Banking,Failed,Cancelled,5.0,0.0,3.0,neha776@example.com
+O0198,C044,Rahul,Nagpur,Maharashtra,18.0,Male,Headphones,Electronics,1,2500,2026-07-20,Cash on Delivery,Failed,Delivered,5.0,15.0,5.0,rahul17@example.com
+O0011,C028,Sneha,Delhi,Delhi,42.0,Female,Bottle,Home,4,700,2026-02-13,UPI,Pending,Cancelled,5.0,5.0,1.0,sneha240@example.com
+O0051,C069,Sahil,Jaipur,Rajasthan,40.0,Female,Bottle,Home,2,700,2026-09-19,Debit Card,Failed,Delivered,4.0,10.0,2.0,sahil192@example.com
